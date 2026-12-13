@@ -479,3 +479,8 @@ File not found: missing.txt
 - 그래프 전용 라이브러리를 쓰지 않았다. 표준 라이브러리는 `hashlib`, `datetime`, `time`, `random`만 쓴다.
 - 탐색, 정렬, 인덱싱 로직은 각각 `graph_algorithms.py`, `sorting.py`, `inverted_index.py`에 분리했다.
 - 파일 저장, 네트워크, 파일 내용 추적은 구현하지 않았다.
+
+## 참고 문서
+
+- [과제가이드](docs/5-3%20과제가이드.md): 미션 요구 사항, 핵심 개념, 구현 순서, 체크리스트
+- [코딩 설명서](docs/5-3%20코딩%20설명서.md): 파일별·함수별 코드 설명
